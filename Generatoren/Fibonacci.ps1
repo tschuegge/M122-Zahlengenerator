@@ -1,5 +1,3 @@
-# Fibonacci
- 
 function Write-Fibonacci {
     param(
         [Parameter(Mandatory = $true)]
@@ -16,5 +14,3 @@ function Write-Fibonacci {
         $aktuelle = $naechste
     }
 }
- 
- 
