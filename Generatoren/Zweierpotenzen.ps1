@@ -1,4 +1,5 @@
 
+# Funktion aufrufen:  write-Zweierpotenzen -anzahl 1-...
 function Write-Zweierpotenzen {
     param(
         [Parameter(Mandatory)]
